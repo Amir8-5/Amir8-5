@@ -50,7 +50,7 @@ Team project: a human-in-the-loop multi-agent coding pipeline pairing a VS Code 
 ### 📚 [University Course Manager](https://github.com/Amir8-5/University-Course-Manager)
 Next.js app for tracking university courses, grades, and GPA, featuring an LLM-powered syllabus parser that extracts structured grading schemes from PDFs.
 - **LLM syllabus parser** (`LlamaParse` + `Groq`) converts syllabus PDFs into normalized, weighted grading tables
-- Cuts API cost and payload size via **client-side PDF cropping** (`pdf-lib`) and **browser gzip compression** (`CompressionStream`), protected by per-IP rate limiting and GitHub Actions CI
+- Cuts API cost and payload size via **client-side PDF cropping** (`pdf-lib`) and **browser gzip compression** (`CompressionStream`), protected by per-account rate limiting (2 parses/day), SHA-256 result caching, and GitHub Actions CI
 
 `Next.js` `TypeScript` `React 19` `Tailwind CSS` `Zustand` `LLM APIs`
 
