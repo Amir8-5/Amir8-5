@@ -13,7 +13,7 @@ I build and ship complete web and backend systems—React/Next.js frontends, Pyt
 
 ## 💻 Experience
 
-- **Cedar Made** — *Software Developer (Industry Partner Project)* · Built client-portal file sharing, threaded project messaging, and business contacts features (`React`, `TypeScript`, `Node.js/Express`, `Supabase/PostgreSQL`) with **PostgreSQL Row-Level Security (RLS)**, server-authorized 60-second signed URLs, unified magic-byte upload validation, and `Vitest` + `Supertest` + `pgTAP` tests in GitHub Actions CI for an 8-person team.
+- **Cedar Made** — *Software Developer (Industry Partner Project)* · Built client-portal file sharing, threaded project messaging, and business contacts features (`React`, `TypeScript`, `Node.js/Express`, `Supabase/PostgreSQL`) with **PostgreSQL Row-Level Security (RLS)** policies for private message threads and attachments, server-authorized 60-second signed URLs, unified magic-byte upload validation, and `Vitest` + `Supertest` + `pgTAP` tests in GitHub Actions CI for an 8-person team.
 - **You're Next Career Network (YNCN)** — *Software Developer* · Built interactive SVG booth drag-and-drop editing (custom React pointer events + pixel-to-SVG coordinate transforms) and a multi-format admin map export pipeline (`PNG`/`JPEG`/`PDF`, multi-floor layouts, role-specific label modes) for `maps.yourenext.ca` (`React`, `Node.js/Express`, `Firestore`).
 - **University of Toronto Formula Racing** — *Web Developer* · Built and maintain the club's responsive `React` + `Tailwind CSS` web application (cars, members, sponsors) serving 400+ users, with Netlify CI/CD pull-request preview deploys.
 
@@ -42,8 +42,8 @@ Fine-tuned ResNet50 identifying which of 7 FromSoftware games a screenshot came 
 
 ### 🤖 [AgenticArmy — Multi-Agent VS Code Extension (Genesis Hackathon)](https://github.com/HasNate618/genai-genesis-2026)
 Team project: a human-in-the-loop multi-agent coding pipeline pairing a VS Code extension UI with a FastAPI orchestration backend.
-- Built a 10-stage job state machine (`planning → conflict analysis → coding → merging → verifying`) with `asyncio.Event` human approval gates and automatic loopbacks on merge/QA failures
-- Coordinates concurrent coding agents with pre-execution conflict detection to prevent overlapping file edits, backed by `pytest` tests and a simulation runtime mode
+- **My part:** built the TypeScript VS Code extension (webview sidebar, live job/log polling, plan/result review UI) and the initial FastAPI job pipeline with `asyncio.Event` human approval gates for plans and results
+- **Team:** extended the pipeline into a 10-stage workflow with pre-execution conflict detection for overlapping file edits, loopbacks on merge/QA failures, and RAG memory
 
 `TypeScript` `VS Code API` `FastAPI` `Python` `LLM` `RAG`
 
